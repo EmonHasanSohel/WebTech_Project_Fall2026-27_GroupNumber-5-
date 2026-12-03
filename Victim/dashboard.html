@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victim Dashboard | SAHAYATA</title>
+    <link rel="stylesheet" href="CSS/dashboard.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <img src="../Images/logo.png" alt="SAHAYATA Logo">
+            <h2>SAHAYATA</h2>
+            <p>Victim Portal</p>
+        </div>
+
+        <nav>
+            <a href="dashboard.html" class="active">Dashboard</a>
+            <a href="help-request.html">Request Help</a>
+            <a href="relief-monitoring.html">Relief Monitoring</a>
+            <a href="profile.html">My Profile</a>
+            <a href="index.html" class="logout">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <h2>Victim Dashboard</h2>
+            <span class="user-badge">Victim Account</span>
+        </header>
+
+        <section class="welcome-banner">
+            <h1>Welcome to SAHAYATA</h1>
+            <p>Request emergency assistance and monitor your relief support.</p>
+            <a href="help-request.html" class="orange-button">
+                Request Emergency Help
+            </a>
+        </section>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <p>Total Requests</p>
+                <h2 id="total-requests">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Pending Requests</p>
+                <h2 id="pending-requests">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>In Progress</p>
+                <h2 id="progress-requests">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Completed Requests</p>
+                <h2 id="completed-requests">0</h2>
+            </div>
+
+        </section>
+
+        <h2 class="section-title">Quick Actions</h2>
+
+        <section class="action-grid">
+
+            <a href="help-request.html" class="action-card">
+                <span class="action-icon">+</span>
+                <h3>Request Help</h3>
+                <p>Submit a new emergency assistance request.</p>
+            </a>
+
+            <a href="relief-monitoring.html" class="action-card">
+                <span class="action-icon">✓</span>
+                <h3>Track Requests</h3>
+                <p>Monitor your assistance request status.</p>
+            </a>
+
+            <a href="relief-monitoring.html" class="action-card">
+                <span class="action-icon">▣</span>
+                <h3>Relief Monitoring</h3>
+                <p>View relief distribution updates.</p>
+            </a>
+
+            <a href="profile.html" class="action-card">
+                <span class="action-icon">●</span>
+                <h3>My Profile</h3>
+                <p>View and update your profile information.</p>
+            </a>
+
+        </section>
+
+        <section class="content-card">
+
+            <div class="card-heading">
+                <h2>Recent Help Requests</h2>
+                <a href="relief-monitoring.html">View All</a>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Request ID</th>
+                            <th>Disaster</th>
+                            <th>Assistance</th>
+                            <th>Priority</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="recent-requests"></tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>SAHAYATA | Disaster Response and Assistance Platform</p>
+        </footer>
+
+    </main>
+
+    <script src="JS/dashboard.js"></script>
+</body>
+</html>
