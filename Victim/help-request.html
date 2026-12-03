@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Help | SAHAYATA</title>
+    <link rel="stylesheet" href="CSS/dashboard.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <img src="../Images/logo.png" alt="SAHAYATA Logo">
+            <h2>SAHAYATA</h2>
+            <p>Victim Portal</p>
+        </div>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="help-request.html" class="active">Request Help</a>
+            <a href="relief-monitoring.html">Relief Monitoring</a>
+            <a href="profile.html">My Profile</a>
+            <a href="index.html" class="logout">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <h2>Emergency Help Request</h2>
+            <span class="user-badge">Victim Account</span>
+        </header>
+
+        <section class="content-card">
+
+            <h2>Submit a Help Request</h2>
+
+            <p class="description">
+                Provide information about the disaster and the assistance you need.
+            </p>
+
+            <p class="demo-notice">
+                Demonstration only. Use fictional information.
+                Requests are not sent to emergency responders.
+            </p>
+
+            <form id="help-request-form" class="form-grid">
+
+                <div>
+                    <label for="disaster-type">Disaster Type</label>
+                    <select id="disaster-type" required>
+                        <option value="">Select Disaster</option>
+                        <option value="Flood">Flood</option>
+                        <option value="Cyclone">Cyclone</option>
+                        <option value="Earthquake">Earthquake</option>
+                        <option value="Fire">Fire</option>
+                        <option value="Landslide">Landslide</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="assistance-type">Assistance Required</label>
+                    <select id="assistance-type" required>
+                        <option value="">Select Assistance</option>
+                        <option value="Food">Food</option>
+                        <option value="Drinking Water">Drinking Water</option>
+                        <option value="Medical Assistance">Medical Assistance</option>
+                        <option value="Shelter">Shelter</option>
+                        <option value="Rescue">Rescue</option>
+                        <option value="Clothing">Clothing</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="priority">Emergency Priority</label>
+                    <select id="priority" required>
+                        <option value="">Select Priority</option>
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                        <option value="Critical">Critical</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="affected-people">Number of Affected People</label>
+                    <input type="number" id="affected-people"
+                           min="1" max="10000" required>
+                </div>
+
+                <div>
+                    <label for="district">District</label>
+                    <input type="text" id="district"
+                           placeholder="Enter district" required>
+                </div>
+
+                <div>
+                    <label for="upazila">Upazila / Area</label>
+                    <input type="text" id="upazila"
+                           placeholder="Enter area" required>
+                </div>
+
+                <div class="full-width">
+                    <label for="location">Affected Location</label>
+                    <textarea id="location" rows="3"
+                              placeholder="Describe the affected location"
+                              required></textarea>
+                </div>
+
+                <div class="full-width">
+                    <label for="request-description">Describe Your Situation</label>
+                    <textarea id="request-description" rows="5"
+                              placeholder="Explain your situation and assistance requirements"
+                              required></textarea>
+                </div>
+
+                <div class="full-width">
+                    <button type="submit" class="primary-button">
+                        Submit Help Request
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+        <footer>
+            <p>SAHAYATA | Disaster Response and Assistance Platform</p>
+        </footer>
+
+    </main>
+
+    <script src="JS/dashboard.js"></script>
+</body>
+</html>
