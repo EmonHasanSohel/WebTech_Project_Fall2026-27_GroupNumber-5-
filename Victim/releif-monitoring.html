@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relief Monitoring | SAHAYATA</title>
+    <link rel="stylesheet" href="CSS/dashboard.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <img src="../Images/logo.png" alt="SAHAYATA Logo">
+            <h2>SAHAYATA</h2>
+            <p>Victim Portal</p>
+        </div>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="help-request.html">Request Help</a>
+            <a href="relief-monitoring.html" class="active">Relief Monitoring</a>
+            <a href="profile.html">My Profile</a>
+            <a href="index.html" class="logout">Logout</a>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <h2>Relief Monitoring</h2>
+            <span class="user-badge">Victim Account</span>
+        </header>
+
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <p>Total Requests</p>
+                <h2 id="total-requests">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Pending</p>
+                <h2 id="pending-requests">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>In Progress</p>
+                <h2 id="progress-requests">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Completed</p>
+                <h2 id="completed-requests">0</h2>
+            </div>
+
+        </section>
+
+        <section class="content-card">
+
+            <div class="card-heading">
+                <h2>My Assistance Requests</h2>
+                <a href="help-request.html" class="primary-button">
+                    New Request
+                </a>
+            </div>
+
+            <p class="description">
+                Track the current status of your assistance requests.
+            </p>
+
+            <div class="filter-row">
+
+                <input type="search" id="request-search"
+                       placeholder="Search by request ID or disaster">
+
+                <select id="status-filter">
+                    <option value="All">All Status</option>
+                    <option value="Pending">Pending</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Completed">Completed</option>
+                </select>
+
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Request ID</th>
+                            <th>Date</th>
+                            <th>Disaster</th>
+                            <th>Assistance</th>
+                            <th>Priority</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="all-requests"></tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <section class="content-card">
+
+            <h2>Relief Distribution Process</h2>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <span>1</span>
+                    <div>
+                        <h3>Request Submitted</h3>
+                        <p>Your assistance request has been recorded.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span>2</span>
+                    <div>
+                        <h3>Request Verification</h3>
+                        <p>The administration reviews the request.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span>3</span>
+                    <div>
+                        <h3>Relief Assignment</h3>
+                        <p>Available resources and volunteers are assigned.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span>4</span>
+                    <div>
+                        <h3>Relief Delivered</h3>
+                        <p>The assistance delivery is confirmed.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>SAHAYATA | Disaster Response and Assistance Platform</p>
+        </footer>
+
+    </main>
+
+    <script src="JS/dashboard.js"></script>
+</body>
+</html>
