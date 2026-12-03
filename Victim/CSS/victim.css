@@ -1,9 +1,17 @@
 
+* {
+    box-sizing: border-box;
+}
+
 body {
     min-height: 100vh;
     height: auto;
+    margin: 0;
     padding: 35px 15px;
+    display: flex;
+    justify-content: center;
     align-items: center;
+    font-family: "Segoe UI", Arial, sans-serif;
 }
 
 .victim-container {
@@ -13,7 +21,12 @@ body {
     padding: 35px;
     background-color: #ffffff;
     border-radius: 15px;
-    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    font-size: 15px;
+}
+
+.victim-container:has(#register-section:not([hidden])) {
+    max-width: 850px;
 }
 
 .brand-section {
@@ -40,15 +53,21 @@ body {
     margin-bottom: 0;
 }
 
+.auth-section[hidden] {
+    display: none !important;
+}
+
 .auth-section h2 {
     text-align: center;
     color: #2c3e50;
+    font-size: 24px;
     margin-bottom: 10px;
 }
 
 .auth-section > p {
     text-align: center;
     color: #666666;
+    font-size: 14px;
     margin-bottom: 25px;
 }
 
@@ -60,42 +79,50 @@ body {
     display: block;
     margin-bottom: 8px;
     color: #333333;
+    font-size: 14px;
     font-weight: 600;
 }
 
 .auth-section input:not([type="checkbox"]),
 .auth-section select,
 .auth-section textarea {
+    display: block;
     width: 100%;
-    padding: 13px;
+    min-width: 0;
+    padding: 12px;
     border: 1px solid #d5dce5;
     border-radius: 8px;
-    font-size: 15px;
+    background-color: #ffffff;
+    color: #2c3e50;
+    font-size: 14px;
     font-family: inherit;
     outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 .auth-section input:focus,
 .auth-section select:focus,
 .auth-section textarea:focus {
     border-color: #34495e;
+    box-shadow: 0 0 0 3px rgba(52, 73, 94, 0.08);
 }
 
 .auth-section textarea {
     resize: vertical;
+    min-height: 85px;
 }
 
 .auth-section form button[type="submit"] {
     width: 100%;
-    padding: 14px;
+    padding: 13px;
     background-color: #34495e;
-    color: white;
+    color: #ffffff;
     border: none;
     border-radius: 8px;
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
-    transition: 0.3s;
+    transition: background-color 0.3s;
 }
 
 .auth-section form button[type="submit"]:hover {
@@ -107,13 +134,20 @@ body {
     background: none;
     border: none;
     cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
     font-weight: 600;
+}
+
+.auth-section button[type="button"]:hover {
+    text-decoration: underline;
 }
 
 .auth-section form > div:has(#remember-me) {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 10px;
 }
 
 .auth-section form > div:has(#remember-me) label {
@@ -121,20 +155,63 @@ body {
     align-items: center;
     gap: 5px;
     margin: 0;
+    cursor: pointer;
 }
 
-.auth-section form > div:has(#remember-me) button {
+#remember-me {
+    width: 15px;
+    height: 15px;
+    margin: 0;
+    accent-color: #34495e;
+    cursor: pointer;
+}
+
+#show-forgot {
     font-size: 13px;
 }
 
 .auth-section > p:last-child {
     margin-top: 22px;
     margin-bottom: 0;
+    font-size: 14px;
+}
+
+#register-form.registration-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 20px;
+    width: 100%;
+}
+
+#register-form.registration-grid > div {
+    margin-bottom: 0;
+    min-width: 0;
+}
+
+#register-form.registration-grid .full-width {
+    grid-column: 1 / -1;
+}
+
+#register-form.registration-grid button[type="submit"] {
+    grid-column: 1 / -1;
+    margin-top: 5px;
+}
+
+#register-section > p:last-child {
+    text-align: center;
+    margin-top: 22px;
+}
+
+#back-to-login {
+    display: block;
+    margin: 22px auto 0;
+    text-align: center;
 }
 
 .back-home {
     text-align: center;
     margin-top: 25px;
+    font-size: 14px;
 }
 
 .back-home a {
@@ -148,48 +225,45 @@ body {
 }
 
 @media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
     .victim-container {
         padding: 25px 18px;
     }
+
+    .brand-section {
+        margin-bottom: 25px;
+    }
+
+    .brand-section .logo {
+        width: 85px;
+        height: 85px;
+    }
+
+    .brand-section h1 {
+        font-size: 25px;
+    }
+
+    .auth-section h2 {
+        font-size: 22px;
+    }
+
+    #register-form.registration-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    #register-form.registration-grid .full-width,
+    #register-form.registration-grid button[type="submit"] {
+        grid-column: auto;
+    }
 }
 
-
-.victim-container {
-    font-size: 15px;
-}
-
-.brand-section h1 {
-    font-size: 28px;
-}
-
-.auth-section h2 {
-    font-size: 24px;
-}
-
-.auth-section > p {
-    font-size: 14px;
-}
-
-.auth-section form label {
-    font-size: 14px;
-}
-
-.auth-section input:not([type="checkbox"]),
-.auth-section select,
-.auth-section textarea {
-    font-size: 14px;
-    padding: 12px;
-}
-
-.auth-section form button[type="submit"] {
-    font-size: 16px;
-    padding: 13px;
-}
-
-.auth-section > p:last-child {
-    font-size: 14px;
-}
-
-.back-home {
-    font-size: 14px;
+@media (max-width: 360px) {
+    .auth-section form > div:has(#remember-me) {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
 }
