@@ -6,10 +6,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Victim Portal | SAHAYATA</title>
-</head>
 
-<link rel="stylesheet" href="../Design/style.css">
-<link rel="stylesheet" href="CSS/victim.css">
+    <link rel="stylesheet" href="../Design/style.css">
+    <link rel="stylesheet" href="CSS/victim.css">
+</head>
 
 <body>
 
@@ -21,7 +21,6 @@
             <p>Victim Assistance Portal</p>
         </div>
 
-
         <section id="login-section" class="auth-section">
 
             <h2>Victim Login</h2>
@@ -31,10 +30,7 @@
             <form id="login-form">
 
                 <div>
-                    <label for="login-identity">
-                        Email or Phone Number
-                    </label>
-
+                    <label for="login-identity">Email or Phone Number</label>
                     <input
                         type="text"
                         id="login-identity"
@@ -45,10 +41,7 @@
                 </div>
 
                 <div>
-                    <label for="login-password">
-                        Password
-                    </label>
-
+                    <label for="login-password">Password</label>
                     <input
                         type="password"
                         id="login-password"
@@ -83,18 +76,16 @@
 
         </section>
 
-
         <section id="register-section" class="auth-section" hidden>
 
             <h2>Victim Registration</h2>
 
             <p>Create your account to receive emergency assistance.</p>
 
-            <form id="register-form">
+            <form id="register-form" class="registration-grid">
 
                 <div>
                     <label for="full-name">Full Name</label>
-
                     <input
                         type="text"
                         id="full-name"
@@ -106,7 +97,6 @@
 
                 <div>
                     <label for="age">Age</label>
-
                     <input
                         type="number"
                         id="age"
@@ -120,7 +110,6 @@
 
                 <div>
                     <label for="gender">Gender</label>
-
                     <select id="gender" name="gender" required>
                         <option value="">Select Gender</option>
                         <option value="Male">Male</option>
@@ -132,7 +121,6 @@
 
                 <div>
                     <label for="dob">Date of Birth</label>
-
                     <input
                         type="date"
                         id="dob"
@@ -141,9 +129,8 @@
                     >
                 </div>
 
-                <div>
+                <div class="full-width">
                     <label for="address">Present Address</label>
-
                     <textarea
                         id="address"
                         name="address"
@@ -155,7 +142,6 @@
 
                 <div>
                     <label for="register-email">Email Address</label>
-
                     <input
                         type="email"
                         id="register-email"
@@ -167,7 +153,6 @@
 
                 <div>
                     <label for="register-phone">Phone Number</label>
-
                     <input
                         type="tel"
                         id="register-phone"
@@ -177,11 +162,8 @@
                     >
                 </div>
 
-                <div>
-                    <label for="nid">
-                        NID Number (Optional)
-                    </label>
-
+                <div class="full-width">
+                    <label for="nid">NID Number (Optional)</label>
                     <input
                         type="text"
                         id="nid"
@@ -192,7 +174,6 @@
 
                 <div>
                     <label for="register-password">Password</label>
-
                     <input
                         type="password"
                         id="register-password"
@@ -204,7 +185,6 @@
 
                 <div>
                     <label for="confirm-password">Confirm Password</label>
-
                     <input
                         type="password"
                         id="confirm-password"
@@ -227,7 +207,6 @@
             </p>
 
         </section>
-
 
         <section id="forgot-section" class="auth-section" hidden>
 
@@ -264,13 +243,14 @@
 
         </section>
 
-
         <div class="back-home">
             <a href="../index.html">Back to Main Website</a>
         </div>
 
     </div>
-<script src="JS/auth.js"></script>
+
+    <script src="JS/auth.js"></script>
+
 </body>
 
 </html>
