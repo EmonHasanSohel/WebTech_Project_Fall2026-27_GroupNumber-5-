@@ -21,7 +21,7 @@ include "../../../Controller/Volunteer/VolunteerRegistrationController.php";
         <h3>Registration</h3>
         <form method="post" action="">
         <fieldset>
-        <legend>Personal Information</legend>
+        <legend> Personal Information </legend>
         <label for="FirstName">First Name:</label>
         <input type="text" id="FirstName" name="FirstName" value="<?php echo $FirstName; ?>">
         <span class="error"><?php echo $FirstNameError; ?></span>
