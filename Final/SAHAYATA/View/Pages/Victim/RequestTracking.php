@@ -4,7 +4,7 @@ $Title = "Request Tracking";
 include "Header.php";
 ?>
     <button type="button" onclick="CheckRequest()">Refresh</button>
-    <span id="refreshmessage">Updates every 10 seconds</span>
+    
     <div id="requestresponse">
         <?php include "VictimTrackingTable.php"; ?>
     </div>
