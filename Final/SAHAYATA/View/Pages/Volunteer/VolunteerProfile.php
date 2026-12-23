@@ -14,7 +14,7 @@ include "Header.php";
                 <tr><td>Phone Number</td><td><?php echo $Profile["phone"]; ?></td></tr>
             </table>
         </div>
-        <h3>Update Profile</h3>
+        <h3>Update Profile </h3>
         <form method="post" action="VolunteerProfile.php">
             <label>First Name</label><input type="text" name="FirstName" value="<?php echo $Profile["first_name"]; ?>" required>
             <label>Last Name</label><input type="text" name="LastName" value="<?php echo $Profile["last_name"]; ?>" required>
