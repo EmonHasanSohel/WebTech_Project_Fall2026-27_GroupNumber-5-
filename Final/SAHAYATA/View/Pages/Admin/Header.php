@@ -18,7 +18,7 @@
         <a href="ResourceAllocation.php">Resource Allocation</a>
         <a href="AdminRegistration.php">Register Admin</a>
         <a href="AdminProfile.php">Profile</a>
-        <a href="../Home.php">Home</a>
+       
         <form method="post" action="../../../Controller/LogoutController.php">
             <input type="submit" value="Logout">
         </form>
