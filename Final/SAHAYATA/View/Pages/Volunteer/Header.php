@@ -14,7 +14,7 @@
     <nav>
         <a href="VolunteerDashboard.php">My Tasks</a>
         <a href="VolunteerProfile.php">Profile</a>
-        <a href="../Home.php">Home</a>
+        
         <form method="post" action="../../../Controller/LogoutController.php">
             <input type="submit" value="Logout">
         </form>
