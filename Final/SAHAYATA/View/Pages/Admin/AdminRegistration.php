@@ -11,7 +11,7 @@ include "../../../Controller/Admin/AdminRegistrationController.php";
 </head>
 <body>
     <main class="form-page">
-        <a href="../Home.php">Choose another user</a>
+        <a href="../Home.php"> go back to Home</a>
         <h1>SAHAYATA</h1>
         <h2>Admin Portal</h2>
         <p class="center">
