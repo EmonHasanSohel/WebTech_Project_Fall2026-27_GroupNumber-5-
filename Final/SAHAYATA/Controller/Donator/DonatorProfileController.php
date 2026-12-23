@@ -37,7 +37,7 @@ if(($_SERVER["REQUEST_METHOD"] ?? "") == "POST")
                 else if($db->changePassword($_SESSION["user_id"], $CurrentPassword, $NewPassword))
                     $_SESSION["message"] = "Password changed successfully.";
                 else
-                    $_SESSION["message"] = "Current password is incorrect.";
+                    $_SESSION["message"] = "Current password is incorrect. ";
             }
         header("Location: DonatorProfile.php");
         exit();
