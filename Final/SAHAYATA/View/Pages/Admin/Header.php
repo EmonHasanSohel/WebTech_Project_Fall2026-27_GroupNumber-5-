@@ -13,7 +13,7 @@
     <h2>Admin Portal</h2>
     <nav>
         <a href="AdminDashboard.php">Dashboard</a>
-        <a href="UserManagement.php">Manage Users</a>
+        
         <a href="RequestManagement.php">Manage Requests</a>
         <a href="ResourceAllocation.php">Resource Allocation</a>
         <a href="AdminRegistration.php">Register Admin</a>
