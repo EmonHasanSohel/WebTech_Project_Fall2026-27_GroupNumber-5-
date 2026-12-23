@@ -1,7 +1,7 @@
 <?php if(!isset($Tasks)) exit(); ?>
     <h3>My Assigned Tasks</h3>
     <?php if(empty($Tasks)) { ?>
-        <p>No delivery tasks assigned yet.</p>
+        <p> No delivery tasks assigned yet. </p>
     <?php } else{ ?>
     <div class="table-box">
     <table>
