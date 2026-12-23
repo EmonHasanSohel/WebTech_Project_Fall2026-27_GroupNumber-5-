@@ -162,7 +162,7 @@ if(($_SERVER["REQUEST_METHOD"] ?? "") == "POST")
                     }
                 else if($db->createUser($FirstName, $LastName, $Email, $Phone, $UserName, $Password))
                     {
-                        $_SESSION["message"] = "Registration Successful. Please log in.";
+                        $_SESSION["message"] = "Registration Successful. Please log in";
                         header("Location: VolunteerLogin.php");
                         exit();
                     }
